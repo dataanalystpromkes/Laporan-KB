@@ -1,0 +1,6 @@
+{
+  "name": "KB Nexus - Dashboard Analitik Laporan KB Puskesmas",
+  "description": "Dashboard analitik laporan Keluarga Berencana (KB) Puskesmas terhubung langsung ke Google Sheets dengan generator kode Google Apps Script (Code.gs & Index.html).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
